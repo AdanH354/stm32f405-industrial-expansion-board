@@ -1,0 +1,15 @@
+Signal, STM32F405 Pin, Destination / Origin, Description,
+SPI_SCK_MCU, PA5, 6N137 (U_ISO1) Pin 6, Isolated SCK (Input to MCU),
+SPI_MOSI_MCU, PA7, 6N137 (U_ISO2) Pin 6, Isolated MOSI (Input to MCU),
+SPI_CS_MCU, PA4, 6N137 (U_ISO3) Pin 6, CS Isolated (Input to MCU),
+SPI_MISO_MCU, PA6, 6N137 (U_ISO4) Pin 2, MISO Isolated (Output from MCU),
+ADC_CH0, PA0, MCP6004 Pin 1, Analog Channel 1, Conditioned
+ADC_CH1, PA1, MCP6004 Pin 7, Analog Channel 2, Conditioned
+ADC_CH2, PA2, MCP6004 Pin 8, Analog Channel 3, Conditioned
+ADC_CH3, PA3, MCP6004 Pin 14, Analog Channel 4 (Conditioned),
+EEPROM_CS, PB12, 25LC256 Pin 1, EEPROM Chip Select,
+EEPROM_SCK, PB13, 25LC256 Pin 6, SPI2 SCK,
+EEPROM_MISO, PB14, 25LC256 Pin 2, SPI2 MISO,
+EEPROM_MOSI, PB15, 25LC256 Pin 5, SPI2 MOSI,
+SWDIO, PA13, J_SW Connector,Data,
+SWCLK, PA14, J_SW Connector,Clock,
